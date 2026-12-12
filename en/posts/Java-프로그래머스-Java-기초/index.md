@@ -2,7 +2,7 @@
 layout: "post"
 title: "[Java] Programmers - Java Basics"
 date: 2026-10-19 00:00:00 +0900
-last_modified_at: 2026-10-19 23:27:00 +0900
+last_modified_at: 2026-11-28 21:06:00 +0900
 categories: ["Programmers", "Java"]
 tags: ["Java", "programmers"]
 description: "[Java] This article summarizes the process of solving basic Java problems for programmers."
@@ -27,7 +27,7 @@ Real number / Integer → If at least one of the numbers is a real number, the q
 
 In Java, the `//` symbol means a comment, so the quotient cannot be obtained with `//` like in Python.
 
-### Addition of fractions
+### addition of fractions
 
 <a class="notion-mention" href="https://school.programmers.co.kr/learn/courses/30/lessons/120808">https://school.programmers.co.kr/learn/courses/30/lessons/120808</a>
 
@@ -54,13 +54,13 @@ class Solution {
 }
 ```
 
-- Error in the first code
-    - Just because it is an irreducible fraction does not mean that all numerators are 1.
-        - Even if the numerator is not 1, the repetition must end when it becomes an irreducible fraction.
+- error in first code
+    - Just because it is an irreducible fraction does not mean that the numerators are all 1.
+        - Even if the numerator is not 1, the iteration must end when it becomes an irreducible fraction.
 
     - To reduce, the priority is to find the smaller value between the numerator and the denominator.
 
-    - Also, in the for statement that repeats from the denominator number to 1, 1 has no meaning in the short form, so there is no need to check it.
+    - Also, in the for statement that repeats from the denominator number to 1, 1 has no meaning in the abbreviation, so there is no need to check it.
 
     ```java
     class Solution {
@@ -84,23 +84,23 @@ class Solution {
     ```
 
 - Code after modification
-    - **If you divide by the greatest common divisor, it becomes an irreducible fraction** → There is no need for the `while` statement.
+    - **Divide once by the greatest common divisor to become an irreducible fraction** → There is no need for the `while` statement.
 
-    - Use `Math.min()` → Returns the smaller of the numerator and denominator
+    - Use `Math.min()` → returns the smaller of the numerator and denominator
 
-### Find median
+### Find the median
 
 <a class="notion-mention" href="https://school.programmers.co.kr/learn/courses/30/lessons/120811">https://school.programmers.co.kr/learn/courses/30/lessons/120811</a>
 
 - Arrays in Java
 
-    - Array declaration
+    - array declaration
 
         ```java
         int[] arr;
         ```
 
-    - Create array
+    - create array
 
         ```java
         int[] arr = new int[5];
@@ -119,7 +119,7 @@ class Solution {
         System.out.println(arr.length);
         ```
 
-    - Array sorting
+    - sort array
 
         - Use `Arrays.sort()` method
 
@@ -136,7 +136,7 @@ class Solution {
 
             - `Arrays.sort(arr);` → Sort the array in ascending order
 
-            - `Arrays.toString(arr)` → Outputs the elements of the array in string form.
+            - `Arrays.toString(arr)` → Outputs the elements of the array in string form
 
                 - If you just use `System.out.println(arr);` → a string indicating the type and hash code of the array is output, not the elements of the array.
 
@@ -161,7 +161,7 @@ class Solution {
 
                 - `Collections.reverseOrder()` → Comparison criteria used for sorting in descending order
 
-            - You must use the `Integer[]` array, not `int[]`.<br>
+            - You should use the array `Integer[]`, not `int[]`.<br>
                 <div class="notion-callout" markdown="1">
 
                 <div class="notion-callout-heading">
@@ -173,13 +173,13 @@ class Solution {
 
                 <div class="notion-indent" markdown="1">
 
-                - `Integer` is a wrapper class to handle `int` as an object.
+                - `Integer` is a wrapper class for handling `int` as an object.
 
-                - `Integer[]` is an array that stores references to `Integer` objects
+                - `Integer[]` is an array that stores references to `Integer` objects.
 
                 </div>
 
-                → `Collections.reverseOrder()` returns `Comparator`, which compares objects. Therefore, `Arrays.sort(배열, Comparator)` can only be used in object arrays, so it cannot be applied to `int[]`.
+                → `Collections.reverseOrder()` returns `Comparator`, which compares objects. Therefore, `Arrays.sort(배열, Comparator)` can only be used in object arrays and cannot be applied to `int[]`.
 
                 </div>
 
@@ -187,7 +187,7 @@ class Solution {
 
 <a class="notion-mention" href="https://school.programmers.co.kr/learn/courses/30/lessons/120812">https://school.programmers.co.kr/learn/courses/30/lessons/120812</a>
 
-#### My solution
+#### my solution
 
 ```java
 class Solution {
@@ -221,7 +221,7 @@ class Solution {
 }
 ```
 
-#### Better solution
+#### better solution
 
 ```java
 class Solution {
@@ -249,15 +249,15 @@ class Solution {
 }
 ```
 
-- Improved use of for loop<br>
-    Using `for(int num : array)`, take out the elements of the array one by one and assign them to num.
+- Improved use of for statements<br>
+    Use `for(int num : array)` to take out the elements of the array one by one and assign them to num.
 
 - Use variable instead of max array
-    - An array was created to check for duplicates, but since it is not needed, the mode value can be checked directly as a variable.
+    - I created an array to check for duplicates, but since it is not needed, I can check the mode value directly as a variable.
 
-    - If the mode value is duplicated while looping through the for loop until the end, -1, and if the new value is greater than the saved max value, it is saved as the mode value again.
+    - If the mode value is duplicated while looping through the for loop until the end, -1, and if the new value is greater than the stored max value, it is saved as the mode value again.
 
-#### Another solution
+#### another solution
 
 ```java
 import java.util.HashMap;
@@ -289,16 +289,16 @@ class Solution {
 }
 ```
 
-- Utilization of `HashMap`<br>
+- Utilizing `HashMap`<br>
     It is simpler to use an array for the problem, but if the number range is large or contains negative numbers, you can also use `HashMap`.
 
     `map.put(num, map.getOrDerfault(num, 0) + 1);` → `getOrDefault(num, 0)` retrieves the number of existing appearances if the number is already stored, and returns 0 if not.
 
-### I hate even numbers
+### I don't like even numbers
 
 <a class="notion-mention" href="https://school.programmers.co.kr/learn/courses/30/lessons/120813">https://school.programmers.co.kr/learn/courses/30/lessons/120813</a>
 
-#### Solution
+#### explanation
 
 ```java
 import java.util.ArrayList;
@@ -321,25 +321,25 @@ class Solution {
 }
 ```
 
-An array must be returned in the answer, but since I did not know how many values would be in the array while solving the problem, I used `ArrayList`.
+An array must be returned in the answer, but since I did not know how many values ​​would be in the array while solving the problem, I used `ArrayList`.
 
 - `ArrayList`
     - An array-based data structure whose size dynamically changes provided by Java.
 
-    - No need to specify the number of elements initially
+    - No need to specify number of elements initially
         - Internal storage automatically expands as needed as you add elements
 
     - Check element count with `arr.size()`
 
     - Basic data types such as `int` and `double` cannot be used as type arguments.
-        - Uses `int` presidential election wrapper class `Integer`
+        - `int` Uses the presidential election wrapper class `Integer`
 
 - `int[] answer = array.stream().mapToInt(Integer::intValue).toArray();`
     - `stream()` → Create `Strem` so that the elements of the list can be processed in order.
 
     - Convert `mapToInt(Integer::intValue)` → `Integer` objects to basic data type `int` values.
 
-    - `toArray()` → Return the converted values in an array
+    - `toArray()` → Return the converted values ​​in an array
 
     <div class="notion-callout" markdown="1">
 
@@ -347,12 +347,12 @@ An array must be returned in the answer, but since I did not know how many value
     <span class="notion-callout-icon">💡</span>
     </div>
 
-    - Declare as ArrayList<br>
+    - Declared as ArrayList<br>
     `ArrayList<Integer> array = new ArrayList<>();`
 
     → Variable type: `ArrayList`, actual created object: `ArrayList`
 
-    - Declare as List<br>
+    - Declared as List<br>
     `List<Integer> array = new ArrayList<>();`
 
     → Variable type: `List`, actual created object: `ArrayList`
@@ -369,7 +369,7 @@ An array must be returned in the answer, but since I did not know how many value
 
     </div>
 
-### Flipped string
+### flipped string
 
 <a class="notion-mention" href="https://school.programmers.co.kr/learn/courses/30/lessons/120822">https://school.programmers.co.kr/learn/courses/30/lessons/120822</a>
 
@@ -392,7 +392,7 @@ An array must be returned in the answer, but since I did not know how many value
 
     The reason why `==` cannot be used → Because the addresses are compared to see if the two variables refer to the same object.
 
-- Strings are immutable objects<br>
+- String is an immutable object<br>
     Once Java's `String` is created, the contents of the object cannot be changed.
 
     ```java
@@ -403,7 +403,7 @@ An array must be returned in the answer, but since I did not know how many value
     System.out.println(str); // Hello
     ```
 
-    → `replace()` returns a new string rather than modifying the original string.
+    → `replace()` does not modify the original string but returns a new string.
 
     <div class="notion-indent" markdown="1">
 
@@ -419,7 +419,7 @@ An array must be returned in the answer, but since I did not know how many value
 
 <a class="notion-mention" href="https://school.programmers.co.kr/learn/courses/30/lessons/120834">https://school.programmers.co.kr/learn/courses/30/lessons/120834</a>
 
-#### Solution
+#### explanation
 
 ```java
 class Solution {
@@ -440,7 +440,7 @@ class Solution {
 }
 ```
 
-- Convert numbers to strings<br>
+- Convert number to string<br>
     `String str = String.valueOf(age);` → Convert the number to a string and use `charAt()` to access each digit.
 
 - Convert letters to numbers<br>
