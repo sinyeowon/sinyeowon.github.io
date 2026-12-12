@@ -1,11 +1,11 @@
 ---
 title: "[SQL] 프로그래머스 - SELECT"
 date: 2026-12-12 00:00:00 +0900
-last_modified_at: 2026-12-13 00:06:00 +0900
+last_modified_at: 2026-12-13 01:50:00 +0900
 categories: ["Programmers", "SQL"]
 tags: ["SQL", "programmers"]
 description: "[SQL] 프로그래머스 SELECT 문제 풀이 과정을 정리한 글입니다."
-description_source: "excerpt"
+description_source: "manual"
 english_url: "/en/posts/SQL-프로그래머스-SELECT/"
 notion_id: "4347788a-fc66-80ca-9427-e887ae75e797"
 notion_lang: "ko"
@@ -40,6 +40,7 @@ ORDER BY ID ASC
     - `OVER()` 내부의 정렬과 마지막 `ORDER BY`는 역할이 다르다.
 
     - 데이터 개수가 그룹 수로 나누어떨어지지 않으면 앞쪽 그룹부터 한 행씩 더 배정한다.
+        ![image](/assets/img/notion/SQL-프로그래머스-SELECT/01-dd096cd0d7.png)
 
     - 값이 같더라도 서로 다른 그룹에 배정될 수 있다. 위 문제에서는 그런 경우가 없다고 보장했다.
 

@@ -2,7 +2,7 @@
 layout: "post"
 title: "[SQL] Programmers - SELECT"
 date: 2026-12-12 00:00:00 +0900
-last_modified_at: 2026-12-13 00:06:00 +0900
+last_modified_at: 2026-12-13 01:50:00 +0900
 categories: ["Programmers", "SQL"]
 tags: ["SQL", "programmers"]
 description: "[SQL] This article summarizes the process of solving the programmer's SELECT problem."
@@ -45,6 +45,7 @@ The above answer code is an example of using `NTILE()` in combination with `CASE
     - The sorting inside `OVER()` and the last `ORDER BY` have different roles.
 
     - If the number of data is not divisible by the number of groups, one more row is assigned starting from the previous group.
+        ![image](/assets/img/notion/SQL-프로그래머스-SELECT/01-dd096cd0d7.png)
 
     - Even if the values ​​are the same, they can be assigned to different groups. In the above problem, it was guaranteed that this would not be the case.
 
@@ -93,7 +94,7 @@ FROM HIGH_SCORE;
 
 #### What is WITH RECURSIVE?
 
-Unlike general `WITH`, a grammar that allows you to repeatedly query data while referring to your own results.
+Unlike general `WITH`, a grammar that allows you to repeatedly search data while referring to your own results.
 
 - Mainly used when searching hierarchical data with parent-child relationships.
 
